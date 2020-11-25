@@ -1,1 +1,1 @@
-![generalized IoT-enabled IoD architecture](https://imgur.com/6yIq8ft)
+[![img1.png](https://i.postimg.cc/xTQytqPd/img1.png)](https://postimg.cc/YjXWSrZc)
